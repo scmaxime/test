@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif; /* Définit la police de toute la page */
+    text-align: center; /* Centre le texte horizontalement */
+    background-color: lightblue; /* Couleur de fond initiale */
+    transition: background-color 0.5s; /* Animation douce lors du changement de couleur */
+}
+
+h1 {
+    color: darkblue; /* Couleur du titre principal */
+}
+
+#texte {
+    font-size: 20px; /* Taille du texte */
+    padding: 10px; /* Espace intérieur autour du texte */
+    display: inline-block; /* Permet d'appliquer padding et hover correctement */
+}
+
+/* Effet au survol de la souris */
+#texte:hover {
+    color: red; /* Change la couleur du texte */
+    background-color: yellow; /* Change la couleur de fond */
+    cursor: pointer; /* Change le curseur en main */
+}
+
+button {
+    margin-top: 20px; /* Espace au-dessus du bouton */
+    padding: 10px 20px; /* Taille interne du bouton */
+    font-size: 16px; /* Taille du texte du bouton */
+}
